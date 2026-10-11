@@ -1,168 +1,223 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&fontSize=70&fontColor=FFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
-</div>
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-  <img src="https://imgs.search.brave.com/AHRCIs_xnPrtbt-3HBwrX7hMDaGRAzcmdlQq0TDzd4Y/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91eHdp/bmcuY29tL3dwLWNv/bnRlbnQvdGhlbWVz/L3V4d2luZy9kb3du/bG9hZC9icmFuZHMt/YW5kLXNvY2lhbC1t/ZWRpYS9hbmRyb2lk/LXN0dWRpby1pY29u/LnBuZw" height="40" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" height="40" alt="apple logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" height="40" alt="chrome logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" height="40" alt="cmake logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" height="40" alt="facebook logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="40" alt="fedora logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firefox/firefox-original.svg" height="40" alt="firefox logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="40" alt="gimp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="40" alt="linkedin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" height="40" alt="neo4j logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuget/nuget-original.svg" height="40" alt="nuget logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original.svg" height="40" alt="redhat logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/safari/safari-original.svg" height="40" alt="safari logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" height="40" alt="twitter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="40" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="windows8 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" height="40" alt="xcode logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/apachecassandra/1287B1" height="40" alt="apachecassandra logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="40" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/google/4285F4" height="40" alt="google logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/dotnet/512BD4" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/spring/6DB33F" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/bootstrap/7952B3" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/eclipseide/2C2255" height="40" alt="eclipseide logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/openstack/ED1944" height="40" alt="openstack logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/opera/FF1B2D" height="40" alt="opera logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/typescript/3178C6" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/woocommerce/96588A" height="40" alt="woocommerce logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=discord" height="40" alt="discord logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="instagram logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=idea" height="40" alt="intellijidea logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="40" alt="powershell logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=symfony" height="40" alt="symfony logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=hibernate" height="40" alt="hibernate logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/chaimaa-lahlou-63272a331/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-<p align="left">👋 Hii, it's me Chaimaa<br><br> I am a motivated computer engineering student with a strong interest in learning, problem-solving, and building meaningful digital solutions. I enjoy challenging myself, improving my skills step by step, and turning ideas into clear and practical results. Curious, disciplined, and adaptable, I am always open to new opportunities that help me grow both technically and personally.</p>
-
-
-
-<br clear="both">
 
 <div align="center">
-  <img height="200" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWhrOG8wMWt4ZTNrdnhpYWZpNDRueG02ZmprOThrd25qcjB2N25zZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5Zesu5VPNGJlm/giphy.gif"  />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Chaimaa%20Lahlou&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Computer%20Engineering%20%7C%20Software%20Development%20%7C%20Networks%20%7C%20AI&descAlignY=58&color=0:101820,50:163A5F,100:2563A6" width="100%" alt="Chaimaa Lahlou profile banner" />
+
+<a href="https://www.linkedin.com/in/chaimaa-lahlou-63272a331/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/lahlou4chaimaa">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
 </div>
 
-###
+## About Me
+
+Hi, I'm **Chaimaa Lahlou**, a computer engineering student specializing in **IT engineering and networks** at EMSI Casablanca, Morocco.
+
+I build software projects that connect application development, databases, industrial workflows, computer vision, data analysis, and network technologies. My experience includes full-stack web applications, mobile development with React Native and Expo, Java desktop applications, OCR integration, real-time communication, relational database design, and data analysis.
+
+I am interested in understanding the complete software lifecycle: requirements, task planning, architecture, implementation, testing, version control, documentation, and deployment.
+
+- **Main interests:** Software Engineering, Full-Stack Development, Computer Networks, Databases, AI integration, OCR, DevOps, and Cybersecurity fundamentals.
+- **Currently developing:** Software architecture, automated testing, containerization, orchestration, application security, and project management practices.
+- **Location:** Casablanca, Morocco.
+- **Languages:** Arabic, French, and English.
+
+> Technology badges reflect a combination of hands-on project use, coursework, and technologies I am exploring. They should not be interpreted as expert-level proficiency in every listed tool.
+
+## Featured Projects
+
+### MIZAN — Industrial Weighing & Gate Management System
+
+An industrial workflow application for vehicle entry and exit, weighing operations, driver and vehicle identification, authorization checks, ticket generation, and operational monitoring.
+
+**Technologies used across the project:** JavaScript, Node.js, Express.js, React, Vite, PostgreSQL, Sequelize ORM, Socket.IO, React Native, Expo, REST APIs, QR codes, PDF generation, Roboflow, and OCR workflows.
+
+- Vehicle entry and exit weighing workflows.
+- OCR-assisted detection and normalization of Moroccan registration plates.
+- QR-enabled weighing tickets and PDF generation.
+- Database relationships between vehicles, drivers, weighing records, tickets, and transport operations.
+- Authorization checks and real-time dashboard updates.
+- API integration between the frontend, backend, database, and OCR service.
+
+Repository: [MizanIndustrialSuite](https://github.com/lahlou4chaimaa/MizanIndustrialSuite)
+
+### TrafficLight — Adaptive Traffic Intersection Simulator
+
+A Java desktop simulation of a road intersection with traffic-light phases, simulated traffic-density indicators, emergency-priority requests, a pedestrian panel, and optional event logging.
+
+**Technologies:** Java, JavaFX, FXML, Maven, MySQL, JDBC, and JUnit 5 dependencies.
+
+Repository: [TrafficLight](https://github.com/lahlou4chaimaa/TrafficLight)
+
+### Data Tunnels — Data Analysis & Anomaly Detection
+
+A desktop-oriented data analysis project exploring data preparation, visualization, dimensionality reduction, clustering, classification, and anomaly detection on tunnel-related data.
+
+**Technologies:** Python, Tkinter, Pandas, NumPy, Matplotlib, scikit-learn, PCA, K-Means, Random Forest, Isolation Forest, Local Outlier Factor, and PyInstaller.
+
+### EMSI Student Mobile App
+
+A student-oriented mobile application concept with academic resources and productivity features.
+
+**Technologies:** React Native, Expo, JavaScript, Node.js, Express.js, and MongoDB.
+
+### ChefGraph — Graph-Based Application
+
+A web application project combining a React frontend, a FastAPI backend, authentication, and graph data storage.
+
+**Technologies:** React, JavaScript, FastAPI, Python, Neo4j, REST APIs, and authentication concepts.
+
+## Technology Stack
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,c,cpp,cs,php,bash,powershell" alt="Java, Python, JavaScript, TypeScript, C, C++, C sharp, PHP, Bash and PowerShell" />
+</p>
+
+### Frontend & UI
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap,materialui,figma" alt="HTML, CSS, React, Vite, Tailwind CSS, Bootstrap, Material UI and Figma" />
+</p>
+
+- HTML5, CSS3, JavaScript, responsive design, React, Vite, React Router, component-based UI, and UI prototyping with Figma.
+
+### Backend, APIs & ORM
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,spring,dotnet,graphql" alt="Node.js, Express, FastAPI, Flask, Django, Spring, .NET and GraphQL" />
+</p>
+
+- Node.js, Express.js, FastAPI, REST API design, JSON, HTTP, middleware, authentication concepts, API integration, Sequelize ORM, and Socket.IO.
+- Additional frameworks and tools to explore: Django, Flask, Spring Boot, ASP.NET Core, GraphQL, Swagger, and OpenAPI.
+
+### Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,android,flutter,firebase" alt="React, Android, Flutter and Firebase" />
+</p>
+
+- React Native, Expo, Expo Go, mobile navigation, camera/QR scanning workflows, and frontend-to-API integration.
+- Additional technologies to explore: Android Studio, Kotlin, Flutter, and Firebase.
+
+### Databases, SQL & Data Modeling
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis,neo4j,oracle,prisma" alt="PostgreSQL, MySQL, MongoDB, SQLite, Redis, Neo4j, Oracle and Prisma" />
+</p>
+
+- **Relational databases:** PostgreSQL, MySQL, MariaDB, Oracle Database, and SQLite.
+- **NoSQL and graph databases:** MongoDB, Neo4j, and Redis.
+- **ORM and database access:** Sequelize ORM, Prisma, JDBC, SQL, database migrations, relationships, constraints, and transactions.
+- **Database tools:** pgAdmin, SQL clients, and database administration fundamentals.
+
+### Data Science, AI, OCR & Computer Vision
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,opencv,tensorflow,pytorch,sklearn" alt="Python, OpenCV, TensorFlow, PyTorch and scikit-learn" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Roboflow-Computer%20Vision-6706CE?style=flat-square" alt="Roboflow" />
+  <img src="https://img.shields.io/badge/EasyOCR-Text%20Recognition-444444?style=flat-square" alt="EasyOCR" />
+  <img src="https://img.shields.io/badge/OCR-Text%20Extraction-555555?style=flat-square" alt="OCR" />
+</p>
+
+- Python, Pandas, NumPy, Matplotlib, scikit-learn, PCA, K-Means, Random Forest, Isolation Forest, and Local Outlier Factor.
+- Roboflow workflows, OCR integration, text extraction, image preprocessing concepts, and normalization of recognized text.
+- Additional technologies to explore: OpenCV, EasyOCR, Tesseract OCR, TensorFlow, PyTorch, Hugging Face, and Jupyter Notebook.
+
+### Networking, Systems & Cybersecurity
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,docker,kubernetes,nginx,azure,aws,terraform,ansible" alt="Linux, Ubuntu, Kali Linux, Docker, Kubernetes, Nginx, Azure, AWS, Terraform and Ansible" />
+</p>
+
+- Networking: TCP/IP, IPv4/IPv6 fundamentals, subnetting, VLANs, routing, switching, DNS, DHCP, NAT, LAN/WAN, and network troubleshooting.
+- Infrastructure and security: firewalls, FortiGate concepts, VPN/IPsec, FortiClient, DMZ, Active Directory, Group Policy, NAC concepts, and access control.
+- Operating systems: Windows, Windows Server concepts, Linux, Ubuntu, and Kali Linux.
+- Security learning areas: network hardening, identity and access management, vulnerability assessment concepts, logging, and incident-response fundamentals.
+
+### DevOps, Cloud & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,gitlab,aws,azure,terraform,ansible,nginx" alt="Docker, Kubernetes, Jenkins, GitHub Actions, GitLab, AWS, Azure, Terraform, Ansible and Nginx" />
+</p>
+
+- Git, GitHub, GitLab, Docker, Docker Compose, Kubernetes, CI/CD concepts, environment variables, application configuration, and deployment fundamentals.
+- Cloud platforms to explore: AWS, Microsoft Azure, and Google Cloud Platform.
+- Infrastructure as Code and automation to explore: Terraform, Ansible, Jenkins, and GitHub Actions.
+
+### Project Management & Collaboration
+
+<p>
+  <img src="https://img.shields.io/badge/Jira-Project%20Management-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Confluence-Documentation-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence" />
+  <img src="https://img.shields.io/badge/Notion-Workspace-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
+  <img src="https://img.shields.io/badge/Trello-Task%20Boards-0052CC?style=flat-square&logo=trello&logoColor=white" alt="Trello" />
+</p>
+
+- Jira, task breakdown, issue tracking, sprint planning concepts, Kanban boards, backlog organization, documentation, and progress tracking.
+- Collaboration tools: Confluence, Notion, Trello, and Microsoft Teams.
+
+### Testing, API Tools & Documentation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=jest,vitest,selenium,postman,vscode,idea,eclipse,visualstudio,jupyter" alt="Jest, Vitest, Selenium, Postman, VS Code, IntelliJ IDEA, Eclipse, Visual Studio and Jupyter" />
+</p>
+
+- JUnit 5, Jest, Vitest, Selenium, Postman, Swagger/OpenAPI, API testing, debugging, and test planning.
+- Documentation and modeling: UML, use-case diagrams, class diagrams, sequence diagrams, activity diagrams, state diagrams, deployment diagrams, and Mermaid.
+- Development environments: Visual Studio Code, IntelliJ IDEA, Eclipse, Visual Studio, and Jupyter Notebook.
+
+### Enterprise & Productivity Tools
+
+- Oracle Database, SQL Developer concepts, Microsoft 365, Excel, Word, PowerPoint, Active Directory, Group Policy, GLPI, Jira, and SAP exposure.
+- IT support and operations concepts: asset inventory, incident tracking, service requests, user access, and technical documentation.
+
+## Development Practices
+
+- Object-oriented programming and modular application design.
+- REST API design, integration, and debugging.
+- Relational and NoSQL data modeling.
+- Frontend/backend integration.
+- Real-time communication with WebSockets and Socket.IO.
+- ORM-based database access with Sequelize.
+- OCR integration, image recognition workflows, and text normalization.
+- Data preparation, visualization, clustering, and anomaly detection.
+- Git version control, branching, commits, and GitHub documentation.
+- Task organization, issue tracking, technical documentation, and iterative improvement.
+- Testing, configuration management, and deployment fundamentals.
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lahlou4chaimaa&show_icons=true&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lahlou4chaimaa&layout=compact&hide_border=true" height="165" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=lahlou4chaimaa&hide_border=true" height="165" alt="GitHub contribution streak" />
+</div>
+
+## Connect With Me
+
+- **LinkedIn:** [Chaimaa Lahlou](https://www.linkedin.com/in/chaimaa-lahlou-63272a331/)
+- **GitHub:** [@lahlou4chaimaa](https://github.com/lahlou4chaimaa)
+
+<div align="center">
+
+*Learning continuously. Building thoughtfully. Improving one project at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:101820,50:163A5F,100:2563A6" width="100%" alt="Profile footer banner" />
+
+</div>
+
