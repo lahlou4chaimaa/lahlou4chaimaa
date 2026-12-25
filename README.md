@@ -4,8 +4,8 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/chaimaa-lahlou-63272a331/"><img src="btn-linkedin.svg" alt="LinkedIn" height="64" /></a>
-<a href="https://github.com/lahlou4chaimaa"><img src="btn-github.svg" alt="GitHub" height="64" /></a>
+<!-- <a href="https://www.linkedin.com/in/chaimaa-lahlou-63272a331/"><img src="btn-linkedin.svg" alt="LinkedIn" height="64" /></a>
+<a href="https://github.com/lahlou4chaimaa"><img src="btn-github.svg" alt="GitHub" height="64" /></a> -->
 
 </div>
 
@@ -116,12 +116,12 @@ flowchart LR
 
 <img src="divider.svg" width="100%" alt="" />
 
-<img src="h-connect.svg" width="100%" alt="Let's Connect" />
+<!-- <img src="h-connect.svg" width="100%" alt="Let's Connect" />
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/chaimaa-lahlou-63272a331/"><img src="btn-linkedin.svg" alt="LinkedIn" height="64" /></a>
-<a href="https://github.com/lahlou4chaimaa"><img src="btn-github.svg" alt="GitHub" height="64" /></a>
+<a href="https://github.com/lahlou4chaimaa"><img src="btn-github.svg" alt="GitHub" height="64" /></a> -->
 
 <img src="footer.svg" width="100%" alt="Learning continuously. Building thoughtfully. Improving one project at a time." />
 
